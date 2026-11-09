@@ -1,0 +1,15 @@
+[project]
+name = "projekt"
+version = "0.1.0"
+description = "Projekt zaliczenowy do przedmiotu BIG DATA"
+readme = "README.md"
+authors = [
+    { name = "Maksym Korshun", email = "korshunmax82@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "altair>=6.3.0",
+    "duckdb>=2.0.0",
+    "marimo>=0.25.2",
+    "polars>=2.1.0",
+]
